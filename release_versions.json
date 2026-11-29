@@ -62,12 +62,12 @@
   {
     "guid": "com.raddude.radrefinements",
     "repo": "https://github.com/bryon82/SailwindRadRefinements",
-    "version": "v1.10.0"
+    "version": "v1.11.0"
   },
   {
     "guid": "com.raddude82.radrefinements",
     "repo": "https://github.com/bryon82/SailwindRadRefinements",
-    "version": "v1.10.0"
+    "version": "v1.11.0"
   },
   {
     "guid": "com.raddude.economicevents",
@@ -92,12 +92,12 @@
   {
     "guid": "com.raddude.hookshangmore",
     "repo": "https://github.com/bryon82/SailwindHooksHangMore",
-    "version": "v2.2.3"
+    "version": "v2.3.0"
   },
   {
     "guid": "com.raddude82.hookshangmore",
     "repo": "https://github.com/bryon82/SailwindHooksHangMore",
-    "version": "v2.2.3"
+    "version": "v2.3.0"
   },
   {
     "guid": "com.raddude.saveslotsplus",
@@ -327,7 +327,7 @@
   {
     "guid": "com.DogEggz.sailwind.freecameraandcollision",
     "repo": "https://github.com/DogEggz01/FreeCameraAndWaterCollision",
-    "version": "1.4.1"
+    "version": "1.4.2"
   },
   {
     "guid": "com.DogEggz.BucketPourFurther",
@@ -362,7 +362,7 @@
   {
     "guid": "DogEggz.EconomyOverhaul",
     "repo": "https://github.com/DogEggz01/EconomyOverhaul",
-    "version": "1.2.2"
+    "version": "1.2.3"
   },
   {
     "guid": "com.DogEggz.HerculesThrow",
