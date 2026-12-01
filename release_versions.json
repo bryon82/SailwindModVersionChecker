@@ -52,12 +52,12 @@
   {
     "guid": "com.raddude.radfixes",
     "repo": "https://github.com/bryon82/SailwindRadFixes",
-    "version": "v1.3.4"
+    "version": "v1.3.5"
   },
   {
     "guid": "com.raddude82.radfixes",
     "repo": "https://github.com/bryon82/SailwindRadFixes",
-    "version": "v1.3.4"
+    "version": "v1.3.5"
   },
   {
     "guid": "com.raddude.radrefinements",
@@ -82,12 +82,12 @@
   {
     "guid": "com.raddude.betterfishing",
     "repo": "https://github.com/bryon82/SailwindBetterFishing",
-    "version": "v1.7.0"
+    "version": "v1.7.2"
   },
   {
     "guid": "com.raddude82.betterfishing",
     "repo": "https://github.com/bryon82/SailwindBetterFishing",
-    "version": "v1.7.0"
+    "version": "v1.7.2"
   },
   {
     "guid": "com.raddude.hookshangmore",
@@ -177,7 +177,7 @@
   {
     "guid": "com.nandbrew.anchorimprovements",
     "repo": "https://github.com/NANDbrew/AnchorImprovements",
-    "version": "v2.0.0"
+    "version": "v2.0.1"
   },
   {
     "guid": "com.nandbrew.furniturefix",
@@ -267,7 +267,7 @@
   {
     "guid": "com.nandbrew.borderexpander",
     "repo": "https://github.com/NANDbrew/borderexpander",
-    "version": "v0.6.2"
+    "version": "v0.6.3"
   },
   {
     "guid": "com.nandbrew.headbonker",
@@ -405,6 +405,11 @@
     "version": "1.1.8"
   },
   {
+    "guid": "DogEggz.ShipwrightTransport",
+    "repo": "https://github.com/DogEggz01/ShipwrightTransportation",
+    "version": "0.2.2"
+  },
+  {
     "guid": "com.kemy.kemyfurniture",
     "repo": "https://github.com/Kemylar/KemyFurnitureMod",
     "version": "v1.7.1"
@@ -437,6 +442,11 @@
   {
     "guid": "com.keevi.fixes",
     "repo": "https://github.com/KeeviDev/SailwindKeeviFixes",
+    "version": "v1.1.0"
+  },
+  {
+    "guid": "com.keevi.performancetweaks",
+    "repo": "https://github.com/KeeviDev/SailwindPerformanceTweaks",
     "version": "v1.1.0"
   },
   {
