@@ -356,6 +356,10 @@
         "repo": "https://github.com/KeeviDev/SailwindKeeviFixes"
     },
     {
+        "guid": "com.keevi.performancetweaks",
+        "repo": "https://github.com/KeeviDev/SailwindPerformanceTweaks"
+    },
+    {
         "guid": "com.august.moresailwindsails",
         "repo": "https://github.com/sum-rock/MoreSailwindSails"
     }
