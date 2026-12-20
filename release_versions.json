@@ -52,12 +52,12 @@
   {
     "guid": "com.raddude.radfixes",
     "repo": "https://github.com/bryon82/SailwindRadFixes",
-    "version": "v1.3.5"
+    "version": "v1.3.6"
   },
   {
     "guid": "com.raddude82.radfixes",
     "repo": "https://github.com/bryon82/SailwindRadFixes",
-    "version": "v1.3.5"
+    "version": "v1.3.6"
   },
   {
     "guid": "com.raddude.radrefinements",
@@ -407,7 +407,7 @@
   {
     "guid": "DogEggz.ShipwrightTransport",
     "repo": "https://github.com/DogEggz01/ShipwrightTransportation",
-    "version": "0.2.2"
+    "version": "0.2.3"
   },
   {
     "guid": "com.kemy.kemyfurniture",
