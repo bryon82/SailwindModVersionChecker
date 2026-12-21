@@ -307,7 +307,7 @@
   {
     "guid": "com.DogEggz.postalexpansion",
     "repo": "https://github.com/DogEggz01/PostalExpansion",
-    "version": "1.1.7"
+    "version": "1.1.8"
   },
   {
     "guid": "com.pete.sailwind.windconfigurator",
@@ -327,7 +327,7 @@
   {
     "guid": "com.DogEggz.sailwind.freecameraandcollision",
     "repo": "https://github.com/DogEggz01/FreeCameraAndWaterCollision",
-    "version": "1.4.3"
+    "version": "1.4.4"
   },
   {
     "guid": "com.DogEggz.BucketPourFurther",
@@ -347,7 +347,7 @@
   {
     "guid": "DogEggz.BetterStorm",
     "repo": "https://github.com/DogEggz01/BetterStorm",
-    "version": "1.2.6"
+    "version": "1.2.7"
   },
   {
     "guid": "DogEggz",
@@ -407,7 +407,7 @@
   {
     "guid": "DogEggz.ShipwrightTransport",
     "repo": "https://github.com/DogEggz01/ShipwrightTransportation",
-    "version": "0.2.3"
+    "version": "0.2.4"
   },
   {
     "guid": "com.kemy.kemyfurniture",
@@ -442,7 +442,7 @@
   {
     "guid": "com.keevi.fixes",
     "repo": "https://github.com/KeeviDev/SailwindKeeviFixes",
-    "version": "v1.3.0"
+    "version": "v1.3.1"
   },
   {
     "guid": "com.keevi.performancetweaks",
