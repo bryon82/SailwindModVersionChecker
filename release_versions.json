@@ -453,5 +453,10 @@
     "guid": "com.august.moresailwindsails",
     "repo": "https://github.com/sum-rock/MoreSailwindSails",
     "version": "v0.4.3"
+  },
+  {
+    "guid": "hu.lampoilisland.hordo",
+    "repo": "https://github.com/UnpaidNPC-SD/cape-mercy",
+    "version": "v0.8.0"
   }
 ]
