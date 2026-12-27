@@ -410,6 +410,21 @@
     "version": "0.2.5"
   },
   {
+    "guid": "DogEggz.PlayerHeightandWeight",
+    "repo": "https://github.com/DogEggz01/PlayerheightandWeight",
+    "version": "1.0.1"
+  },
+  {
+    "guid": "DogEggz.MoreDreams",
+    "repo": "https://github.com/DogEggz01/MoreDreams",
+    "version": "1.0.0"
+  },
+  {
+    "guid": "DogEggz.FlyingColors",
+    "repo": "https://github.com/DogEggz01/FlyingColors",
+    "version": "1.0.1"
+  },
+  {
     "guid": "com.kemy.kemyfurniture",
     "repo": "https://github.com/Kemylar/KemyFurnitureMod",
     "version": "v1.8.1"
