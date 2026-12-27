@@ -326,6 +326,19 @@
     {
         "guid": "DogEggz.ShipwrightTransport",
         "repo": "https://github.com/DogEggz01/ShipwrightTransportation"
+    
+    },
+    {
+        "guid": "DogEggz.PlayerHeightandWeight",
+        "repo": "https://github.com/DogEggz01/PlayerheightandWeight"
+    },
+    {
+        "guid": "DogEggz.MoreDreams",
+        "repo": "https://github.com/DogEggz01/MoreDreams"
+    },
+    {
+        "guid": "DogEggz.FlyingColors",
+        "repo": "https://github.com/DogEggz01/FlyingColors"
     },
     {
         "guid": "com.kemy.kemyfurniture",
