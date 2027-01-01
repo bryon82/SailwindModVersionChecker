@@ -162,7 +162,7 @@
   {
     "guid": "com.nandbrew.shipyardexpansion",
     "repo": "https://github.com/NANDbrew/ShipyardExpansion",
-    "version": "v0.13.1"
+    "version": "v0.13.2"
   },
   {
     "guid": "com.nandbrew.savecleaner",
@@ -452,7 +452,7 @@
   {
     "guid": "com.keevi.defthands",
     "repo": "https://github.com/KeeviDev/SailwindDeftHands",
-    "version": "v2.0.0"
+    "version": "v2.1.0"
   },
   {
     "guid": "com.keevi.fixes",
